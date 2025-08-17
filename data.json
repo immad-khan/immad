@@ -1,0 +1,148 @@
+[
+  {
+    "category": "Bio",
+    "content": "I am a software engineering student passionate about AI, data science, cybersecurity, and innovative tech solutions. I am currently a Data Science Intern at Ezitech."
+  },
+  {
+    "category": "Competitions",
+    "subcategory": "Game-Dev",
+    "content": "Got 3rd position in Game-Dev competition at NASCON - FAST 2025."
+  },
+    {
+    "category": "Competitions",
+    "subcategory": "Hackathon",
+    "content": "Competed at CUST Hackathon 2025, where we made a BioScout App that recognizes, tracks and gives info on wildlifr animal and plants."
+  },
+    {
+    "category": "Competitions",
+    "subcategory": "Hackathon",
+    "content": "Presented an idea and a small prototype at UET Taxila 2025, to make a system that detects poverty in a area that runs webcrawlers on different websites and scraps the data such as light intensity ina area, per acre price of the land, diseases in the area etc."
+  },
+      {
+    "category": "Competitions",
+    "subcategory": "Capture the Flag",
+    "content": "Our team Madies tried our luck at the Capture the Flag competition and were able to atain many flags from images, webs, cryptography etc."
+  },
+        {
+    "category": "Competitions",
+    "subcategory": "Quiz Competition at Punjab College",
+    "content": "My team up with Israr(my friend) made us achieve the 2nd position at the Quiz Competition at Punjab College in 2022."
+  },
+          {
+    "category": "Competitions",
+    "subcategory": "Aviation Quest-Quiz Competition from IST",
+    "content": "Participated at the aviation quest quiz competition from Inter Space Technologies in 2022."
+  },
+          {
+    "category": "Physical Sports",
+    "subcategory": "Football at inter departmental matches at CUST",
+    "content": "Played in Software-Engineering football team at inter departmental matches at CUST in 2025."
+  },
+  {
+    "category": "Education",
+    "content": "Bachelor's in Software Engineering at Capital University of Science and Technology (CUST)."
+  },
+  {
+    "category": "Experience",
+    "subcategory": "Internship",
+    "content": "Data Science Intern at Ezitech, focusing on data preprocessing, model training, and exploratory data analysis."
+  },
+    {
+    "category": "Experience",
+    "subcategory": "Intern",
+    "content": "Actively perform many tasks at VIS office CUST including graphic designing, social media management, organizing VIS events and maitaining students records."
+  },
+  {
+    "category": "Experience",
+    "subcategory": "Analyst",
+    "content": "Call Summary Analyst at AceTech, analyzing and summarizing call data."
+  },
+  {
+    "category": "Experience",
+    "subcategory": "Teaching",
+    "content": "Teacher at SJS Academy, teaching Math and Computer Science to students."
+  },
+  {
+    "category": "Experience",
+    "subcategory": "Customer Service",
+    "content": "Call Service Representative at Eracon, providing customer support and resolving inquiries."
+  },
+{
+  "category": "Projects",
+  "subcategory": "Drone",
+  "content": "Developed a gesture-controlled drone using ESP32, MPU6050, and ESP-NOW for wireless communication.",
+  "title": "Gesture-Controlled Drone",
+  "description": "A drone controlled via hand movements.",
+  "technologies": "ESP32, MPU6050, ESP-NOW"
+},
+  {
+  "category": "Projects",
+  "subcategory": "Voice Chatbot-AI",
+  "content": "Developed a voice-to-voice chatbot.",
+  "description": "Built using Gradio, OpenAI Whisper, pandas, Google Text-to-Speech, and LLaMA 3."
+},
+  {
+    "category": "Projects",
+    "subcategory": "BioScout-AI & Backend",
+    "content": "BioScout Islamabad: AI-powered web platform for biodiversity observation, species identification, and ecological awareness using Microsoft ResNet 50, LLaMA 3 and Python with Flask as the framework."
+  },
+  {
+    "category": "Projects",
+    "subcategory": "Security Tool",
+    "content": "Website scanning tool for security vulnerabilities with HTML report generation and JavaScript analysis."
+  },
+  {
+    "category": "Projects",
+    "subcategory": "Image Scanner",
+    "content": "Image scanning tool for detecting malicious content."
+  },
+  {
+    "category": "Projects",
+    "subcategory": "E-commerce",
+    "content": "Boutique e-commerce store designed with WordPress and Elementor, integrated with WooCommerce and customized layouts for user experience."
+  },
+  {
+    "category": "Projects",
+    "subcategory": "Webscraper",
+    "content": "Webscraper using BeautifulSoup and Scrapy for extracting data from websites."
+  },
+  {
+    "category": "Projects",
+    "subcategory": "School Website",
+    "content": "Simple website for Spirit School Hyderabad branch."
+  },
+  {
+    "category": "Skills",
+    "subcategory": "Programming Languages",
+    "content": "Python, JavaScript, C++"
+  },
+  {
+    "category": "Skills",
+    "subcategory": "Frameworks/Tools",
+    "content": "Flask, FastAPI, React, Node.js"
+  },
+  {
+    "category": "Skills",
+    "subcategory": "Specializations",
+    "content": "Machine Learning, Data Analysis, Network Security, IoT Development, Web Development"
+  },
+  {
+    "category": "Organizational Certifications",
+    "subcategory": "Community Service",
+    "content": "Appreciation by Islamabad Traffic Police, Friends of Police by Islamabad Traffic Police, First Aid Training by Pakistan Red Crescent, Organizing Blood Camp by Jamila Sultana Foundation, Donating Blood for Jamila Sultana Foundation, Organizing Certificate Distribution Ceremony by Juggi Foundation, Organizing VIS Orientation at CUST, Tree Plantation by Khidmat Ka Safar, Appreciation for YEC CUST Iftar Drive by HHRD."
+  },
+  {
+    "category": "Certifications",
+    "subcategory": "Professional",
+    "content": "Microsoft Cybersecurity Course Completion, Participation in Coding Competition CUST Excite Cup 2024, Participation at Hackathon CUST 2025, Participant at Hackxilla UET Taxila 2025, Participant at Game Dev at NASCON - FAST 2025, Participant at CTF at NASCON - FAST 2025, Participation at World Space Week by ISTNCGSA-SERL 2021, Appreciation for Quiz Competition at PGC 2022."
+  },
+  {
+    "category": "Awards",
+    "subcategory": "Events",
+    "content": "Compère for Hult Prize event and volunteer for SportsWeek event organization."
+  },
+  {
+    "category": "Semester/CGPA",
+    "content": "3.34/4.00, 6th semester."
+  }
+]
